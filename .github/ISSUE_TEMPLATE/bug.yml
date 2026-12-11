@@ -1,0 +1,26 @@
+name: Bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: JAI version
+      description: Settings > About
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead. Add the error text or a screenshot if there is one.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Invoice editor, PDF or e-invoice, Check (validation), Import, Export or backup, Send by mail, Letterhead, Settings, Other]
+  - type: markdown
+    attributes:
+      value: Do not attach real invoices or customer data. A test invoice that shows the problem is best.

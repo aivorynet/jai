@@ -1,0 +1,11 @@
+name: Feature request
+description: Something JAI should do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you need?
+      description: Describe the task you want to do and why. A country, an e-invoice format or a rule? Name it.
+    validations:
+      required: true
