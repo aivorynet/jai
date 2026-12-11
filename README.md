@@ -14,15 +14,17 @@
 </p>
 
 <p>
-  <b>Write an invoice, get a proper e-invoice. On your own PC, for free.</b><br>
+  <b>Write an invoice, get a proper e-invoice. On your own computer, for free.</b><br>
   XRechnung, ZUGFeRD / Factur-X and Peppol BIS, checked with the official rules. No account, no subscription, no cloud.
 </p>
 
-JAI is an invoicing app for Windows. You write the invoice on a page that looks like the printed invoice, and JAI does the rest: the VAT, the PDF, the e-invoice and the check that it's valid. Then you send it from your own mail account, or save the files. Your data never leaves your PC.
+JAI is an invoicing app. You write the invoice on a page that looks like the printed invoice, and JAI does the rest: the VAT, the PDF, the e-invoice and the check that it's valid. Then you send it from your own mail account, or save the files. Your data never leaves your computer.
 
 ## Get it
 
-**[Get JAI from the Microsoft Store](https://apps.microsoft.com/detail/9PNF8D1PK4LS)**. Microsoft signs it, so Windows doesn't warn you, and it updates itself. Windows 10 and 11.
+**Windows:** [get JAI from the Microsoft Store](https://apps.microsoft.com/detail/9PNF8D1PK4LS). Microsoft signs it, so Windows doesn't warn you, and it updates itself. Windows 10 and 11.
+
+**Mac, iPhone and iPad:** coming soon. [Star](https://github.com/aivorynet/jai) or watch this repository and you'll hear when they're out.
 
 ## What it does
 
@@ -68,7 +70,7 @@ Found a security problem? Don't open a public ticket, write to contact@aivory.ne
 
 ## Your data
 
-JAI keeps everything on your PC: your company data, customers and invoices. It connects to one server only, your own mail server, when you send an invoice. No analytics, no tracking. The details are in the [privacy policy](https://aivory.net/jai-privacy/).
+JAI keeps everything on your computer: your company data, customers and invoices. It connects to one server only, your own mail server, when you send an invoice. No analytics, no tracking. The details are in the [privacy policy](https://aivory.net/jai-privacy/).
 
 ## Buy me a coffee
 
