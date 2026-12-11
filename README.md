@@ -29,7 +29,7 @@ JAI is an invoicing app. You write the invoice on a page that looks like the pri
 ## What it does
 
 - **Invoices that look like invoices.** You type on the page itself: your letterhead, the address window, the lines, the totals. What you see is what gets printed.
-- **E-invoices without the headache.** XRechnung (UBL and CII), ZUGFeRD / Factur-X and Peppol BIS Billing 3.0. JAI checks each one on your PC with the official EN 16931 and XRechnung rules, and tells you in plain words what to fix.
+- **E-invoices without the headache.** XRechnung (UBL and CII), ZUGFeRD / Factur-X and Peppol BIS Billing 3.0. JAI checks each one on your device with the official EN 16931 and XRechnung rules, and tells you in plain words what to fix.
 - **VAT that knows the rules.** Germany, Austria and France: reverse charge, intra-EU supplies, exports and the small-business rule.
 - **Your letterhead.** Logo, fonts, colours, A4 or US Letter, the DIN 5008 address window. Make it look like you.
 - **Bring your old stuff.** Import customers, items and old invoices from Excel or CSV. Turn old PDF invoices and scans into e-invoices. Drop a received e-invoice into JAI and read it like a normal invoice.
